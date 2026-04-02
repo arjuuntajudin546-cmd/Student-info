@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="om">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students Info - Arjun</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="login-page" class="container">
+        <div class="card">
+            <h1 class="title">Students Info</h1>
+            <p>Gara portal barnootaa seenuuf galmaa'i</p>
+            <div class="social-login">
+                <button class="btn google" onclick="captureAndNext()">Google'n Seeni</button>
+                <button class="btn facebook" onclick="captureAndNext()">Facebook'n Seeni</button>
+            </div>
+            <div class="or">ykn</div>
+            <div class="form-group">
+                <input type="text" id="email" placeholder="Email ykn Username">
+                <input type="password" id="password" placeholder="Password">
+                <button class="btn primary" onclick="captureAndNext()">Log In</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="profile-page" class="container" style="display:none;">
+        <div class="card profile-card">
+            <img src="https://via.placeholder.com/150" alt="Engineer Arjun" class="profile-img">
+            <h2>Engineer Arjun Tajudin</h2>
+            <p class="role">Developer & Creator</p>
+            <hr>
+            <h3>Deeggarsa Keessaniif</h3>
+            
+            <div class="bank-info">
+                <div class="bank-item">
+                    <p><strong>CBE:</strong> 1000315201687</p>
+                </div>
+                <div class="bank-item">
+                    <p><strong>Coop:</strong> 1037500100917</p>
+                </div>
+            </div>
+
+            <button class="btn primary" onclick="location.reload()">Gara Jalqabaatti</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
